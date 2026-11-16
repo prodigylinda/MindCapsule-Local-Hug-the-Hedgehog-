@@ -1,4 +1,6 @@
-# MindCapsule — Hug the Hedgehog
+# MindCapsule — Hug the Hedgehog -previous
+formal one can be saw in MindCapsule_Hugging-the-Hedgehog repository,the following introduction is about the formal one ,this one result can be seen in https://www.bilibili.com/video/BV17n8y6aE3E/  or   https://youtu.be/PUI62vXR5Xo
+
 
 ## Private Development Repository
 
